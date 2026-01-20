@@ -1,27 +1,27 @@
 Installing Service on Lion and Snow Leopard
 -------------------------------------------
 
-Starting from a **.workflow** file
+Starting from a **.workflow** file:
 
-1. double click on **.workflow** file
-1. Lion should ask "file comes from internet..." you say continue
-1. Lion should ask "install service or open in automator?" you click on install button
-1. all done, now in Finder under Services menu you should see the new item
+1. Double-click the **.workflow** file.
+1. Lion should ask "file comes from internet..." Click Continue.
+1. Lion should ask "install service or open in Automator?" Click the Install button.
+1. All done. Now, in Finder under the Services menu, you should see the new item.
 
-but if Lion doesn't ask to install you need to copy the file manually
+But if Lion doesn't ask to install, you need to copy the file manually:
 
-1. Using Finder go to /Users/**you account name**/Library
-1. inside Library folder you should see a folder called *Services*
-1. if the folder *Services* doesn't exists you must create it
-1. copy the file **.workflow** into Services folder
-1. all done, now in Finder under Services menu you should see the new item
+1. Using Finder, go to /Users/**your account name**/Library.
+1. Inside the Library folder, you should see a folder called *Services*.
+1. If the *Services* folder doesn't exist, you must create it.
+1. Copy the **.workflow** file into the Services folder.
+1. All done. Now, in Finder under the Services menu, you should see the new item.
 
-maybe the Library folder isn't visible from Finder (this is the default behaviour on Lion)
+Maybe the Library folder isn't visible from Finder (this is the default behavior on Lion):
 
-1. open a Finder window and press Command+Shift+G (or from Finder menu Go -> "Go to Folder...")
-1. a dialog appears where you can input the destination folder
-1. type ~/Library and press enter
-1. inside Library folder you should see a folder called *Services*
-1. if the folder *Services* doesn't exists you must create it
-1. copy the file **.workflow** into Services folder
-1. all done, now in Finder under Services menu you should see the new item
+1. Open a Finder window and press Command+Shift+G (or from the Finder menu, Go -> "Go to Folder...").
+1. A dialog appears where you can enter the destination folder.
+1. Type ~/Library and press Enter.
+1. Inside the Library folder, you should see a folder called *Services*.
+1. If the *Services* folder doesn't exist, you must create it.
+1. Copy the **.workflow** file into the Services folder.
+1. All done. Now, in Finder under the Services menu, you should see the new item.

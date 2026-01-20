@@ -1,28 +1,28 @@
-VisualDiffer Scripts
-=====
+# VisualDiffer Scripts
 
-This repository contains all open source Automator scripts used with [VisualDiffer for Mac] [1]
+This repository contains all open-source Automator scripts used with [VisualDiffer for Mac][1].
 
-List of Scripts
------------------------------------------
+## List of Scripts
 
 ### Compare with VisualDiffer (Finder Script)
 
-Add to Finder context menu (under Services) a new menu item to allow files and folders comparison.
+Add a new menu item to the Finder context menu (under Services) to allow file and folder comparison.
 
 #### How to install
 
-- On Lion double click on "Compare with VisualDiffer.workflow" file
-- On Snow Leopard you must copy manually the file "Compare with VisualDiffer.workflow" inside the directory /Users/your account name/Library/Services. If the directory 'Services' doesn't exist you must create it
+- On Snow Leopard and above, you must manually copy the "Compare with VisualDiffer.workflow" file into /Users/your account name/Library/Services. If the 'Services' directory doesn't exist, you must create it.
+- On Lion, double-click the "Compare with VisualDiffer.workflow" file.
 
-More details about installation are available [here] [2]
+More details about installation are available [here][2].
 
 #### How to use
 
-- When elements to compare are both visible on Finder window simply select the two files or folders and choose "Compare with VisualDiffer" from service menu
+- Open the Finder context menu and check under `Quick Actions` or `Services`
 
-- When elements to compare are on different folders select first element from Finder and click on menu item then browse to second element and again click on menu item, the comparison will start. If you have more Finder windows visible first element can be selected using menu item from first window and second from another Finder window
+- When the elements to compare are both visible in a Finder window, simply select the two files or folders and choose "Compare with VisualDiffer" from the service menu.
+
+- When the elements to compare are in different folders, select the first element in Finder and click the menu item. Then browse to the second element and click the menu item again; the comparison will start. If you have multiple Finder windows visible, the first element can be selected using the menu item from the first window and the second from another Finder window.
 
 
-[1]: http://visualdiffer.com
+[1]: https://visualdiffer.com
 [2]: https://github.com/visualdiffer/scripts/blob/master/installServices.md
